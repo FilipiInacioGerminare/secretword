@@ -1,0 +1,152 @@
+.game h1 {
+  font-size: 2.5em;
+}
+
+.points span {
+  font-weight: bold;
+}
+
+.tip span {
+  color: #ecfa00;
+}
+
+.wordContainer {
+  margin: 1.5em;
+  padding: 1.5em;
+  border: 20px solid #ecfa00;
+  display: flex;
+}
+
+.letter,
+.blankSquare {
+  font-size: 70px;
+  line-height: 1.5;
+  border: 3px solid #000;
+  height: 100px;
+  width: 100px;
+  text-transform: uppercase;
+  background-color: #fff;
+  color: #000;
+  font-weight: bold;
+}
+
+.letterContainer p {
+  margin-bottom: 1.2em;
+}
+
+.letterContainer form {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.letterContainer input {
+  height: 50px;
+  width: 50px;
+  font-size: 2em;
+  text-align: center;
+  margin-right: 1em;
+}
+
+/* Teclado Virtual */
+.virtualKeyboard {
+  margin: 2em 0;
+}
+
+.virtualKeyboard p {
+  margin-bottom: 1em;
+  color: #ecfa00;
+  font-weight: bold;
+}
+
+.keyboard {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.key {
+  width: 40px;
+  height: 40px;
+  font-size: 1.2em;
+  font-weight: bold;
+  border: 2px solid #fff;
+  border-radius: 8px;
+  background: #1646a0;
+  color: #fff;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.key:hover:not(:disabled) {
+  background: #0923af;
+  transform: scale(1.05);
+}
+
+.key:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.key.guessed {
+  background: #4caf50;
+  border-color: #4caf50;
+}
+
+.key.wrong {
+  background: #f44336;
+  border-color: #f44336;
+}
+
+/* Chute da Palavra Inteira */
+.wordGuessContainer {
+  margin: 2em 0;
+  padding: 1em;
+  border: 2px solid #ecfa00;
+  border-radius: 10px;
+  background: rgba(236, 250, 0, 0.1);
+}
+
+.wordGuessContainer p {
+  margin-bottom: 1em;
+  color: #ff6b6b;
+  font-weight: bold;
+}
+
+.wordGuessContainer form {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1em;
+  flex-wrap: wrap;
+}
+
+.wordGuessContainer input {
+  height: 50px;
+  padding: 0 15px;
+  font-size: 1.2em;
+  border: 2px solid #fff;
+  border-radius: 25px;
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  min-width: 250px;
+}
+
+.wordGuessContainer input::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.wordGuessBtn {
+  background: #ff6b6b !important;
+  border-color: #ff6b6b !important;
+  font-size: 1em !important;
+  padding: 0 25px !important;
+}
+
+.wordGuessBtn:hover {
+  background: #ff5252 !important;
+  border-color: #ff5252 !important;
+}
